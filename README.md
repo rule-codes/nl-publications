@@ -1,10 +1,12 @@
 # nl-publications
 
+Not affiliated with, endorsed by or certified by the Dutch government.
+
 Use this package only through the packages that declare the Dutch state's identifiers: nl-bsn, nl-rsin, nl-kvk-number, nl-btw-id and nl-bwb.
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
